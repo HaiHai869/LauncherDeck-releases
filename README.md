@@ -1,4 +1,4 @@
-\# LauncherDeck
+\# LaunchDeck
 
 
 
@@ -6,7 +6,7 @@
 
 
 
-LauncherDeck is a Windows desktop application that provides a simple and convenient way to manage website shortcuts in one place.
+LaunchDeck is a Windows desktop application that provides a simple and convenient way to manage website shortcuts in one place.
 
 
 
@@ -46,11 +46,11 @@ Instead of being limited to a fixed number of browser shortcuts, LauncherDeck al
 
 
 
-Download the latest version of LauncherDeck from the GitHub Releases page:
+Download the latest version of LaunchDeck from the GitHub Releases page:
 
 
 
-\[\*\*Download LauncherDeck – Latest Release\*\*](https://github.com/HaiHai869/LauncherDeck-releases/releases)
+\[\*\*Download LaunchDeck – Latest Release\*\*](https://github.com/HaiHai869/LauncherDeck-releases/releases)
 
 
 
